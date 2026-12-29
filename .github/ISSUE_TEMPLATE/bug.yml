@@ -6,7 +6,7 @@ body:
       value: |-
         **Public issue · 公开反馈**
 
-        Never attach a real HAR, HTTP log, URL, cookie, header or response. Use the supplied fixtures or invented timings. 请勿提交原始抓包、网址、请求头、Cookie 或正文。
+        Never attach a real HAR, Playwright trace, HTTP log, URL, cookie, header or response. Use the supplied fixtures or invented timings. 请勿提交追踪包、原始抓包、网址、请求头、Cookie 或正文。
   - type: dropdown
     id: area
     attributes:
