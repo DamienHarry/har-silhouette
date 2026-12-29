@@ -1,0 +1,54 @@
+name: Timing or comparison problem · 抓包计时问题
+description: Show an unexpected timing, coverage warning or budget result on synthetic data. 用虚构时序复现。
+body:
+  - type: markdown
+    attributes:
+      value: |-
+        **Public issue · 公开反馈**
+
+        Never attach a real HAR, HTTP log, URL, cookie, header or response. Use the supplied fixtures or invented timings. 请勿提交原始抓包、网址、请求头、Cookie 或正文。
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did it happen? · 出现在哪个功能
+      options:
+        - Waterfall · 请求瀑布图
+        - Compare runs · 两次对比
+        - Reports · 导出报告
+        - CLI budgets · 命令行阈值
+        - Import or build · 导入或构建
+    validations:
+      required: true
+  - type: input
+    id: runtime
+    attributes:
+      label: Environment · 运行环境
+      placeholder: Browser or Node version, OS and release or commit if known
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce · 复现步骤
+      description: Include baseline order, filters or limits. For a new example, list relative start, duration and known
+        phases in milliseconds. 请注明基准顺序、筛选或阈值，时间以毫秒为单位。
+      placeholder: |-
+        1. Open the sample and choose Compare runs.
+        2. Expand the wait samples.
+        3. Select the data resource type.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and observed · 预期和实际结果
+      description: Give the expected and observed times or exit codes and explain how you counted. 请分别给出预期与实际的毫秒数或退出码。
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before posting · 发布前检查
+      options:
+        - label: I used synthetic data and excluded real network details. 我使用了虚构数据，未包含真实网络记录。
+          required: true
