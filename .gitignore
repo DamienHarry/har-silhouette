@@ -1,5 +1,14 @@
+# Local browser captures can contain private headers, cookies and payloads.
+*.[hH][aA][rR]
+*.[hH][aA][rR].[jJ][sS][oO][nN]
+*.har.gz
+!examples/demo.har
+
+# Default downloads can still expose a timing pattern.
+/silhouette.json
+/silhouette-counts.json
+/silhouette.md
+/silhouette.html
+/har-silhouette.html
 __pycache__/
-*.pyc
-.venv/
 .DS_Store
-node_modules/
